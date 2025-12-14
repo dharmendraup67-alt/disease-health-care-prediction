@@ -1,2 +1,3 @@
 # disease-health-care-prediction
-they analysis dataset and provide user interface of  healhcare 
+Disease Health Care Prediction
+This project focuses on predicting diseases using machine learning techniques based on patient health data such as symptoms, medical history, and test results. The system helps in early diagnosis and decision support for healthcare professionals by providing accurate disease predictions. It includes data preprocessing, model training, evaluation, and prediction to improve healthcare outcomes and reduce treatment costs.
